@@ -17,3 +17,38 @@ tenants:
       SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
       SERVICE_CONFIG__storeData__CEI__DB_Config__SERVER: placeholder
 
+  CNE:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: uicne.advisor360.com
+      SERVICE_REGISTRY__storeData__activityUrl: uicne.advisor360.com/activity
+      SERVICE_CONFIG__storeData__CNE__DB_Config__SERVER: abc.tenant09.prod.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CNE__DB_Config__SERVER: placeholder
+
+  CTE:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: uicte.advisor360.com
+      SERVICE_REGISTRY__storeData__activityUrl: uicte.advisor360.com/activity
+      SERVICE_CONFIG__storeData__CTE__DB_Config__SERVER: abc.tenant10.prod.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CTE__DB_Config__SERVER: placeholder
+
+  CEL:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: uicel.advisor360.com
+      SERVICE_REGISTRY__storeData__activityUrl: uicel.advisor360.com/activity
+      SERVICE_CONFIG__storeData__CEL__DB_Config__SERVER: abc.tenant11.prod.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CEL__DB_Config__SERVER: placeholder
+
+  CTW:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: uictw.advisor360.com
+      SERVICE_REGISTRY__storeData__activityUrl: uictw.advisor360.com/activity
+      SERVICE_CONFIG__storeData__CTW__DB_Config__SERVER: abc.tenant12.prod.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CTW__DB_Config__SERVER: placeholder
