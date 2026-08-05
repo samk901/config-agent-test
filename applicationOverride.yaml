@@ -1,0 +1,19 @@
+tenants:
+  ABC:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: https://abc.com
+      SERVICE_REGISTRY__storeData__activityUrl: https://abc.com/activity
+      SERVICE_CONFIG__storeData__ABC__DB_Config__SERVER: abc.db.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__ABC__DB_Config__SERVER: placeholder
+
+  CEI:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: https://ceicom
+      SERVICE_REGISTRY__storeData__activityUrl: https://cei.com/activity
+      SERVICE_CONFIG__storeData__CEI__DB_Config__SERVER: cei.db.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CEI__DB_Config__SERVER: placeholder
+
