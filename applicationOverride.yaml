@@ -17,3 +17,20 @@ tenants:
       SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
       SERVICE_CONFIG__storeData__CEI__DB_Config__SERVER: placeholder
 
+  CNE:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: uicne.demo.local
+      SERVICE_REGISTRY__storeData__activityUrl: uicne.demo.local/activity
+      SERVICE_CONFIG__storeData__CNE__DB_Config__SERVER: abc.tenant09.prod.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CNE__DB_Config__SERVER: placeholder
+
+  CTE:
+    PROD:
+      SERVICE_REGISTRY__webServer__ServiceUrl: uicte.demo.local
+      SERVICE_REGISTRY__storeData__activityUrl: uicte.demo.local/activity
+      SERVICE_CONFIG__storeData__CTE__DB_Config__SERVER: abc.tenant10.prod.com
+    SHARED:
+      SERVICE_REGISTRY__webServer__ServiceUrl: placeholder
+      SERVICE_CONFIG__storeData__CTE__DB_Config__SERVER: placeholder
